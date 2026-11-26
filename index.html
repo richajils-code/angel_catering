@@ -41,7 +41,6 @@
     .font-editorial {
       font-family: 'Cormorant Garamond', Georgia, serif;
     }
-    /* Hide scrollbar for horizontal cuisine pills while keeping touch scroll */
     .no-scrollbar::-webkit-scrollbar {
       display: none;
     }
@@ -49,12 +48,10 @@
       -ms-overflow-style: none;
       scrollbar-width: none;
     }
-    /* Vintage subtle paper grain & ornamental border helpers */
     .vintage-frame {
-      background-image: radial-gradient(rgba(155, 118, 56, 0.08) 1px, transparent 0);
+      background-image: radial-gradient(rgba(155, 118, 56, 0.09) 1px, transparent 0);
       background-size: 20px 20px;
     }
-    /* Google Pay style animated checkmark */
     @keyframes gpayCircle {
       0% { transform: scale(0.5); opacity: 0; }
       60% { transform: scale(1.08); opacity: 1; }
@@ -85,34 +82,33 @@
 
   <!-- TOP NAVIGATION BAR -->
   <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-gold/25">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-3">
-      <!-- Brand Identity (Full name visible on mobile & desktop; tagline removed from navbar) -->
-      <a href="#top" class="flex items-center gap-2.5 sm:gap-3.5 min-w-0 group">
-        <span class="w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-burgundy text-cream flex items-center justify-center shrink-0 border border-gold/40 shadow-sm group-hover:bg-burgundyDark transition-colors">
-          <svg class="w-4 h-4 sm:w-5 sm:h-5 text-goldLight" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+    <div class="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-2">
+      <!-- Brand Name (Full name visible on mobile & desktop, no tagline or "Quotation Sheet" text) -->
+      <a href="#top" class="flex items-center gap-2 sm:gap-3 min-w-0">
+        <span class="w-8 h-8 sm:w-11 sm:h-11 rounded-full bg-burgundy text-goldLight flex items-center justify-center shrink-0 border border-gold/40">
+          <svg class="w-4 h-4 sm:w-5 sm:h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
             <path stroke-linecap="round" stroke-linejoin="round" d="M8 3v7a3 3 0 006 0V3M11 3v18M17 3v18M17 3c2 2 2 5 0 7" />
           </svg>
         </span>
-        <span class="font-editorial font-bold tracking-wide text-burgundy text-base sm:text-xl md:text-2xl leading-tight truncate">
+        <span class="font-editorial font-bold tracking-wide text-burgundy text-sm sm:text-xl md:text-2xl leading-none whitespace-nowrap">
           ANGEL EVENTS &amp; CATERING
         </span>
       </a>
 
-      <!-- Right Controls: Selected Count Pill (Optional) + Three-Dots Navigation Menu -->
-      <div class="flex items-center gap-2 sm:gap-3 shrink-0 relative">
-        <a href="#quotation-desk" id="nav-selected-badge" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-ivory border border-gold/35 text-xs font-semibold text-burgundy hover:bg-linen transition-colors">
+      <!-- Right Controls: Three-Dots Navigation Menu -->
+      <div class="flex items-center gap-2 shrink-0 relative">
+        <a href="#quotation-desk" id="nav-selected-badge" class="hidden md:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-ivory border border-gold/35 text-xs font-semibold text-burgundy hover:bg-linen transition-colors">
           <span class="w-2 h-2 rounded-full bg-burgundy"></span>
-          <span id="nav-selected-count">0 Dishes Selected</span>
+          <span id="nav-selected-count">0 Items Selected</span>
         </a>
 
-        <!-- Three-Dots Dropdown Trigger -->
         <button
           id="nav-dots-btn"
           type="button"
           aria-label="Open section navigation menu"
           aria-expanded="false"
           aria-haspopup="true"
-          class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-ivory hover:bg-linen border border-gold/35 text-burgundy flex items-center justify-center transition-colors focus:outline-none focus:ring-2 focus:ring-burgundy/30"
+          class="w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-ivory hover:bg-linen border border-gold/35 text-burgundy flex items-center justify-center transition-colors focus:outline-none"
         >
           <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <circle cx="12" cy="5" r="2" />
@@ -121,37 +117,37 @@
           </svg>
         </button>
 
-        <!-- Three-Dots Dropdown Panel -->
+        <!-- Three-Dots Dropdown -->
         <div
           id="nav-dots-menu"
           role="menu"
-          class="hidden absolute right-0 top-12 sm:top-14 w-64 rounded-2xl bg-cream border border-gold/35 shadow-xl py-2.5 z-50"
+          class="hidden absolute right-0 top-12 sm:top-14 w-64 rounded-2xl bg-cream border border-gold/35 shadow-xl py-2 z-50"
         >
           <div class="px-4 py-1.5 border-b border-gold/20">
-            <p class="text-[11px] font-semibold uppercase tracking-widest text-gold">Jump to Section</p>
+            <p class="text-[11px] font-semibold uppercase tracking-widest text-gold">Navigate To</p>
           </div>
-          <a href="#top" role="menuitem" class="nav-jump-link flex items-center justify-between px-4 py-2.5 text-sm font-medium text-espresso hover:bg-ivory hover:text-burgundy transition-colors">
-            <span>Home &amp; Heritage</span>
+          <a href="#top" role="menuitem" class="nav-jump-link flex items-center justify-between px-4 py-2.5 text-sm font-medium text-espresso hover:bg-ivory hover:text-burgundy">
+            <span>Home</span>
             <span class="text-xs text-muted">01</span>
           </a>
-          <a href="#menu-collection" role="menuitem" class="nav-jump-link flex items-center justify-between px-4 py-2.5 text-sm font-medium text-espresso hover:bg-ivory hover:text-burgundy transition-colors">
+          <a href="#menu-collection" role="menuitem" class="nav-jump-link flex items-center justify-between px-4 py-2.5 text-sm font-medium text-espresso hover:bg-ivory hover:text-burgundy">
             <span>Menu Collection</span>
             <span class="text-xs text-muted">02</span>
           </a>
-          <a href="#live-stations" role="menuitem" class="nav-jump-link flex items-center justify-between px-4 py-2.5 text-sm font-medium text-espresso hover:bg-ivory hover:text-burgundy transition-colors">
-            <span>Live Counters &amp; Stations</span>
+          <a href="#live-stations" role="menuitem" class="nav-jump-link flex items-center justify-between px-4 py-2.5 text-sm font-medium text-espresso hover:bg-ivory hover:text-burgundy">
+            <span>Live Counters</span>
             <span class="text-xs text-muted">03</span>
           </a>
-          <a href="#reviews-section" role="menuitem" class="nav-jump-link flex items-center justify-between px-4 py-2.5 text-sm font-medium text-espresso hover:bg-ivory hover:text-burgundy transition-colors">
-            <span>Client Reviews</span>
+          <a href="#reviews-section" role="menuitem" class="nav-jump-link flex items-center justify-between px-4 py-2.5 text-sm font-medium text-espresso hover:bg-ivory hover:text-burgundy">
+            <span>Google Reviews</span>
             <span class="text-xs text-muted">04</span>
           </a>
-          <a href="#quotation-desk" role="menuitem" class="nav-jump-link flex items-center justify-between px-4 py-2.5 text-sm font-semibold text-burgundy bg-ivory/70 hover:bg-linen transition-colors">
-            <span>Request Quote &amp; Event Details</span>
+          <a href="#quotation-desk" role="menuitem" class="nav-jump-link flex items-center justify-between px-4 py-2.5 text-sm font-semibold text-burgundy bg-ivory/70 hover:bg-linen">
+            <span>Request Quote &amp; Details</span>
             <span class="text-xs px-2 py-0.5 rounded-full bg-burgundy text-cream" id="menu-drawer-count">0</span>
           </a>
-          <div class="mt-1.5 pt-2 px-4 border-t border-gold/20 flex items-center justify-between text-xs text-muted">
-            <span>Direct Desk</span>
+          <div class="mt-1 pt-2 px-4 border-t border-gold/20 flex items-center justify-between text-xs text-muted">
+            <span>Call Desk</span>
             <a href="tel:9447313649" class="font-semibold text-burgundy hover:underline">9447313649</a>
           </div>
         </div>
@@ -160,11 +156,10 @@
   </header>
 
   <!-- HERO SECTION -->
-  <section id="top" class="relative overflow-hidden border-b border-gold/25">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-        <!-- Left Copy -->
-        <div class="lg:col-span-7 space-y-6">
+  <section id="top" class="border-b border-gold/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-5">
           <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-ivory border border-gold/35 text-xs font-semibold uppercase tracking-widest text-gold">
             <span>Est. 1999</span>
             <span>&bull;</span>
@@ -176,40 +171,36 @@
           </h1>
 
           <p class="text-base sm:text-lg text-muted max-w-2xl leading-relaxed">
-            Founded by Jils George in 1999, Angel Events &amp; Catering crafts authentic Kerala Sadhyas, wedding banquets, live culinary counters, and bespoke celebration menus tailored to your guest list.
+            Founded by Jils George in 1999, Angel Events &amp; Catering crafts authentic Kerala Sadhyas, wedding banquets, live culinary counters, and bespoke celebration menus tailored to your event.
           </p>
 
-          <div class="flex flex-wrap items-center gap-3.5 pt-1">
-            <a href="#menu-collection" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-burgundy hover:bg-burgundyDark text-cream text-sm font-semibold tracking-wide shadow-sm transition-colors">
-              <span>Explore Menu Collection</span>
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a href="#menu-collection" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-burgundy hover:bg-burgundyDark text-cream text-sm font-semibold tracking-wide transition-colors">
+              <span>Explore Menu</span>
               <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6" />
               </svg>
             </a>
             <a href="#quotation-desk" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-ivory hover:bg-linen text-burgundy border border-gold/40 text-sm font-semibold tracking-wide transition-colors">
-              <span>Build Event Inquiry</span>
+              <span>Request Quotation</span>
             </a>
             <a href="tel:9447313649" class="inline-flex items-center gap-2 px-4 py-3 text-sm font-semibold text-espresso hover:text-burgundy transition-colors">
-              <svg class="w-4 h-4 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
-              </svg>
-              <span>9447313649</span>
+              <span>Call: 9447313649</span>
             </a>
           </div>
         </div>
 
-        <!-- Right Lookbook Feature Card -->
         <div class="lg:col-span-5">
-          <div class="relative rounded-3xl overflow-hidden border border-gold/35 bg-ivory shadow-md">
+          <div class="rounded-3xl overflow-hidden border border-gold/35 bg-ivory shadow-sm">
             <img
-              src="https://i.pinimg.com/736x/20/95/5a/20955a45f901ca76b56e57b5b4eeaa33.jpg"
-              alt="Traditional Kerala Wedding Feast &amp; Culinary Presentation"
-              class="w-full h-72 sm:h-80 object-cover"
+              src="data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20320%22%20width%3D%22600%22%20height%3D%22320%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%234A121D%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23231815%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%22600%22%20height%3D%22320%22%20fill%3D%22url%28%23g%29%22/%3E%0A%20%20%3Ccircle%20cx%3D%22490%22%20cy%3D%2270%22%20r%3D%22110%22%20fill%3D%22%23C5A059%22%20fill-opacity%3D%220.14%22/%3E%0A%20%20%3Ccircle%20cx%3D%22110%22%20cy%3D%22260%22%20r%3D%22130%22%20fill%3D%22%23C5A059%22%20fill-opacity%3D%220.10%22/%3E%0A%20%20%3Crect%20x%3D%2228%22%20y%3D%2228%22%20width%3D%22544%22%20height%3D%22264%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23C5A059%22%20stroke-opacity%3D%220.35%22%20stroke-width%3D%221.5%22/%3E%0A%20%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22128%22%20r%3D%2246%22%20fill%3D%22%23C5A059%22%20fill-opacity%3D%220.18%22%20stroke%3D%22%23C5A059%22%20stroke-opacity%3D%220.6%22%20stroke-width%3D%222%22/%3E%0A%20%20%3Cpath%20d%3D%22M282%20112v22a18%2018%200%200036%200v-22M300%20112v36%22%20stroke%3D%22%23FAF6F0%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22/%3E%0A%20%20%3Ctext%20x%3D%22300%22%20y%3D%22206%22%20text-anchor%3D%22middle%22%20fill%3D%22%23FAF6F0%22%20font-family%3D%22Georgia%2C%20serif%22%20font-size%3D%2224%22%20font-weight%3D%22bold%22%20letter-spacing%3D%220.5%22%3ETraditional%20Feast%20%26%20Banquet%3C/text%3E%0A%20%20%3Ctext%20x%3D%22300%22%20y%3D%22236%22%20text-anchor%3D%22middle%22%20fill%3D%22%23C5A059%22%20font-family%3D%22sans-serif%22%20font-size%3D%2211%22%20letter-spacing%3D%223%22%3EANGEL%20EVENTS%20%26amp%3B%20CATERING%3C/text%3E%0A%3C/svg%3E"
+              alt="Angel Events & Catering Banquet Presentation"
+              class="w-full h-56 sm:h-64 object-cover"
             />
             <div class="p-6 bg-cream border-t border-gold/25 flex items-center justify-between gap-4">
               <div>
-                <p class="text-xs font-semibold uppercase tracking-widest text-gold">Bespoke Planning</p>
-                <p class="font-editorial text-xl font-bold text-burgundy mt-0.5">25+ Years of Culinary Heritage</p>
+                <p class="text-xs font-semibold uppercase tracking-widest text-gold">Hospitality Since 1999</p>
+                <p class="font-editorial text-xl font-bold text-burgundy mt-0.5">Weddings, Sadhyas &amp; Live Counters</p>
               </div>
               <span class="px-3.5 py-1.5 rounded-full bg-ivory border border-gold/35 text-xs font-semibold text-espresso shrink-0">
                 50 – 2,500+ Guests
@@ -224,20 +215,18 @@
   <!-- MENU COLLECTION SECTION -->
   <section id="menu-collection" class="py-14 sm:py-20 border-b border-gold/25">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <!-- Header Row -->
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-8 border-b border-gold/25">
         <div>
           <p class="text-xs font-semibold uppercase tracking-widest text-gold mb-2">Curated Lookbook</p>
           <h2 class="font-editorial text-4xl sm:text-5xl font-bold text-burgundy">Menu Collection</h2>
         </div>
         <p class="text-sm sm:text-base text-muted max-w-md leading-relaxed">
-          Select signature courses across our kitchens to assemble your quotation request. Every menu is priced individually per seasonal market rates and guest count.
+          Select signature dishes across our kitchens to build your quotation request. Priced individually per seasonal market rates and guest count.
         </p>
       </div>
 
-      <!-- Filter Bar: Cuisine Pills with Right Scroll Arrow + Uniform Pure Veg Only Pill + Search -->
+      <!-- Filter Bar: Cuisine Tabs + Arrow After Chinese + Uniform Pure Veg Button + Search -->
       <div class="pt-7 pb-8 flex flex-col lg:flex-row lg:items-center gap-3.5">
-        <!-- Scrollable Cuisine Tabs with Visual Right-Arrow Indicator -->
         <div class="relative flex-1 min-w-0 flex items-center">
           <div
             id="cuisine-tabs-scroll"
@@ -272,14 +261,14 @@
             </button>
           </div>
 
-          <!-- Gradient Fade + Arrow Button showing more categories past Chinese -->
+          <!-- Right-Arrow Scroll Cue -->
           <div class="absolute right-0 top-0 bottom-0 flex items-center pl-6 bg-gradient-to-l from-cream via-cream/95 to-transparent pointer-events-none">
             <button
               id="cuisine-scroll-right"
               type="button"
               aria-label="Scroll right for more cuisine categories"
               title="More categories"
-              class="pointer-events-auto w-9 h-9 rounded-full bg-ivory hover:bg-burgundy text-burgundy hover:text-cream border border-gold/45 shadow-sm flex items-center justify-center transition-colors"
+              class="pointer-events-auto w-9 h-9 rounded-full bg-ivory hover:bg-burgundy text-burgundy hover:text-cream border border-gold/45 shadow-xs flex items-center justify-center transition-colors"
             >
               <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
@@ -288,19 +277,18 @@
           </div>
         </div>
 
-        <!-- Uniformly Sized Pure Veg Only Button + Search Input -->
+        <!-- Uniformly Sized Pure Veg Only Pill + Search Box -->
         <div class="flex flex-wrap sm:flex-nowrap items-center gap-2.5 shrink-0">
           <button
             id="pure-veg-btn"
             type="button"
             aria-pressed="false"
-            class="h-11 px-5 rounded-full text-xs font-semibold uppercase tracking-wider inline-flex items-center gap-2.5 bg-ivory hover:bg-linen text-espresso border border-gold/35 transition-colors shrink-0"
+            class="h-11 px-5 rounded-full text-xs font-semibold uppercase tracking-wider inline-flex items-center justify-center gap-2 bg-ivory hover:bg-linen text-espresso border border-gold/35 transition-colors shrink-0"
           >
-            <span class="w-3.5 h-3.5 rounded-sm border border-emerald-700 flex items-center justify-center shrink-0">
+            <span class="w-3.5 h-3.5 rounded-xs border border-emerald-700 flex items-center justify-center shrink-0">
               <span class="w-2 h-2 rounded-full bg-emerald-700"></span>
             </span>
             <span>Pure Veg Only</span>
-            <span id="pure-veg-dot" class="w-2 h-2 rounded-full bg-gold/40 transition-colors"></span>
           </button>
 
           <div class="relative flex-1 sm:w-60">
@@ -321,7 +309,7 @@
       <!-- Menu Cards Grid -->
       <div id="menu-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
 
-      <!-- Empty Search State -->
+      <!-- Empty State -->
       <div id="menu-empty-state" class="hidden text-center py-14 px-4 rounded-3xl bg-ivory border border-gold/25">
         <p class="font-editorial text-2xl font-bold text-burgundy">No matching dishes found</p>
         <p class="text-sm text-muted mt-1">Try switching the cuisine tab or clearing your search filter.</p>
@@ -332,7 +320,7 @@
     </div>
   </section>
 
-  <!-- LIVE STATIONS & COUNTERS -->
+  <!-- LIVE STATIONS SECTION -->
   <section id="live-stations" class="py-14 sm:py-20 bg-ivory/60 border-b border-gold/25">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-8 border-b border-gold/25">
@@ -341,7 +329,7 @@
           <h2 class="font-editorial text-3xl sm:text-5xl font-bold text-burgundy">Live Counters &amp; Stations</h2>
         </div>
         <p class="text-sm sm:text-base text-muted max-w-md leading-relaxed">
-          Add theatrical live food counters prepared piping hot at your venue. None are pre-selected—tap any station to include it.
+          Tap any live counter to include it in your quotation request. Nothing is pre-selected by default.
         </p>
       </div>
 
@@ -359,7 +347,7 @@
         </div>
         <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-ivory border border-gold/35 text-xs font-semibold text-espresso">
           <span class="text-amber-600 text-sm">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-          <span>4.9 Rating &bull; Kottayam Families</span>
+          <span>4.9 Rating &bull; Kottayam &amp; Central Kerala</span>
         </div>
       </div>
 
@@ -415,7 +403,7 @@
           <h2 class="font-editorial text-3xl sm:text-5xl font-bold text-burgundy">Request Your Event Quotation</h2>
         </div>
         <p class="text-sm text-muted max-w-md">
-          Start with a blank slate—choose only the dishes and live stations you want, fill in your event details, and send directly to <span class="font-semibold text-espresso">angeleventselanji1999@gmail.com</span>.
+          Starts blank by default—add only the dishes or counters you want, fill in your event details, and submit directly to <span class="font-semibold text-espresso">angeleventselanji1999@gmail.com</span>.
         </p>
       </div>
 
@@ -425,7 +413,7 @@
           <div class="flex items-center justify-between gap-3 pb-3 border-b border-gold/25">
             <div>
               <h3 class="font-editorial text-2xl font-bold text-burgundy">Selected Menu Items</h3>
-              <p class="text-xs text-muted mt-0.5">Nothing selected by default—add dishes above</p>
+              <p class="text-xs text-muted mt-0.5">0 items selected by default</p>
             </div>
             <button
               id="clear-all-btn"
@@ -444,8 +432,8 @@
           </div>
         </div>
 
-        <!-- Right: Event Details & Submission Form -->
-        <div class="lg:col-span-7 rounded-3xl bg-cream border border-gold/35 p-6 sm:p-8 shadow-sm">
+        <!-- Right: Event Details Form -->
+        <div class="lg:col-span-7 rounded-3xl bg-cream border border-gold/35 p-6 sm:p-8 shadow-xs">
           <form id="quotation-form" class="space-y-5">
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
@@ -510,7 +498,7 @@
               <button
                 id="submit-quote-btn"
                 type="submit"
-                class="h-12 px-7 rounded-full bg-burgundy hover:bg-burgundyDark text-cream text-sm font-semibold tracking-wide shadow-sm transition-colors inline-flex items-center gap-2"
+                class="h-12 px-7 rounded-full bg-burgundy hover:bg-burgundyDark text-cream text-sm font-semibold tracking-wide transition-colors inline-flex items-center gap-2"
               >
                 <span>Send Quotation Request</span>
                 <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -527,7 +515,6 @@
               </button>
             </div>
 
-            <!-- Inline status fallback message -->
             <div id="quote-inline-status" class="hidden rounded-2xl p-4 bg-ivory border border-gold/35 text-sm text-espresso"></div>
           </form>
         </div>
@@ -537,7 +524,6 @@
 
   <!-- VINTAGE ELEGANT & UNIFORMLY ALIGNED FOOTER -->
   <footer class="vintage-frame bg-ivory border-t-2 border-gold/40 text-espresso">
-    <!-- Decorative Vintage Top Rule -->
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-10">
       <div class="flex items-center justify-center gap-4 mb-10">
         <span class="h-px flex-1 bg-gradient-to-r from-transparent via-gold/45 to-gold/45"></span>
@@ -545,11 +531,10 @@
         <span class="h-px flex-1 bg-gradient-to-l from-transparent via-gold/45 to-gold/45"></span>
       </div>
 
-      <!-- Uniform 3-Column Aligned Grid -->
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-6 items-start pb-10 border-b border-gold/30">
-        <!-- Column 1: Brand Emblem & Contact Details -->
+        <!-- Column 1: Brand & Contact -->
         <div class="lg:col-span-5 flex items-start gap-4">
-          <div class="w-12 h-12 rounded-full bg-burgundy text-goldLight flex items-center justify-center shrink-0 border-2 border-gold/50 shadow-sm mt-0.5">
+          <div class="w-12 h-12 rounded-full bg-burgundy text-goldLight flex items-center justify-center shrink-0 border-2 border-gold/50 mt-0.5">
             <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
               <path stroke-linecap="round" stroke-linejoin="round" d="M8 3v7a3 3 0 006 0V3M11 3v18M17 3v18M17 3c2 2 2 5 0 7" />
             </svg>
@@ -559,22 +544,16 @@
               ANGEL EVENTS &amp; CATERING
             </h3>
             <p class="text-xs sm:text-sm font-medium text-gold">
-              A Legacy of Fine Dining &bull; Elanji &amp; Kollappally, Kottayam
+              Elanji &amp; Kollappally, Kottayam
             </p>
             <div class="pt-1 text-xs sm:text-sm text-espresso space-y-0.5">
-              <p>
-                <span class="font-semibold">Phone:</span>
-                <a href="tel:9447313649" class="hover:text-burgundy transition-colors">9447313649</a>
-              </p>
-              <p class="break-all">
-                <span class="font-semibold">Email:</span>
-                <a href="mailto:angeleventselanji1999@gmail.com" class="text-muted hover:text-burgundy transition-colors">angeleventselanji1999@gmail.com</a>
-              </p>
+              <p><span class="font-semibold">Phone:</span> <a href="tel:9447313649" class="hover:text-burgundy">9447313649</a></p>
+              <p class="break-all"><span class="font-semibold">Email:</span> <a href="mailto:angeleventselanji1999@gmail.com" class="text-muted hover:text-burgundy">angeleventselanji1999@gmail.com</a></p>
             </div>
           </div>
         </div>
 
-        <!-- Column 2: Uniformly Aligned Social & Review Connections (Instagram, Facebook, Google) -->
+        <!-- Column 2: Uniformly Aligned Connections (Instagram, Facebook, Google) -->
         <div class="lg:col-span-4 flex flex-col lg:items-center">
           <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-gold mb-3">Connect With Us</p>
           <div class="grid grid-cols-3 gap-2.5 w-full max-w-sm">
@@ -582,7 +561,7 @@
               href="https://www.instagram.com/"
               target="_blank"
               rel="noopener noreferrer"
-              class="h-11 px-3 rounded-full bg-cream hover:bg-burgundy text-espresso hover:text-cream border border-gold/45 shadow-xs inline-flex items-center justify-center gap-2 text-xs font-semibold tracking-wide transition-colors"
+              class="h-11 px-3 rounded-full bg-cream hover:bg-burgundy text-espresso hover:text-cream border border-gold/45 inline-flex items-center justify-center gap-2 text-xs font-semibold tracking-wide transition-colors"
             >
               <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
                 <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
@@ -596,7 +575,7 @@
               href="https://www.facebook.com/"
               target="_blank"
               rel="noopener noreferrer"
-              class="h-11 px-3 rounded-full bg-cream hover:bg-burgundy text-espresso hover:text-cream border border-gold/45 shadow-xs inline-flex items-center justify-center gap-2 text-xs font-semibold tracking-wide transition-colors"
+              class="h-11 px-3 rounded-full bg-cream hover:bg-burgundy text-espresso hover:text-cream border border-gold/45 inline-flex items-center justify-center gap-2 text-xs font-semibold tracking-wide transition-colors"
             >
               <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
                 <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
@@ -606,7 +585,7 @@
 
             <a
               href="#reviews-section"
-              class="h-11 px-3 rounded-full bg-cream hover:bg-burgundy text-espresso hover:text-cream border border-gold/45 shadow-xs inline-flex items-center justify-center gap-2 text-xs font-semibold tracking-wide transition-colors"
+              class="h-11 px-3 rounded-full bg-cream hover:bg-burgundy text-espresso hover:text-cream border border-gold/45 inline-flex items-center justify-center gap-2 text-xs font-semibold tracking-wide transition-colors"
             >
               <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
                 <circle cx="12" cy="12" r="10" />
@@ -618,19 +597,18 @@
           </div>
         </div>
 
-        <!-- Column 3: Aligned Quick Navigation Links -->
+        <!-- Column 3: Quick Links -->
         <div class="lg:col-span-3 flex flex-col lg:items-end">
           <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-gold mb-3">Quick Links</p>
           <nav aria-label="Footer navigation" class="grid grid-cols-2 gap-x-6 gap-y-2.5 text-xs sm:text-sm font-medium text-espresso">
             <a href="#top" class="hover:text-burgundy transition-colors">Home</a>
-            <a href="#menu-collection" class="hover:text-burgundy transition-colors">Menus &amp; Stations</a>
-            <a href="#reviews-section" class="hover:text-burgundy transition-colors">Google Reviews</a>
-            <a href="#quotation-desk" class="hover:text-burgundy transition-colors">Request Quote</a>
+            <a href="#menu-collection" class="hover:text-burgundy transition-colors">Menu</a>
+            <a href="#reviews-section" class="hover:text-burgundy transition-colors">Reviews</a>
+            <a href="#quotation-desk" class="hover:text-burgundy transition-colors">Quote</a>
           </nav>
         </div>
       </div>
 
-      <!-- Bottom Copyright Line -->
       <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-muted">
         <p>&copy; 1999 &ndash; 2026 Angel Events &amp; Catering. All rights reserved.</p>
         <p class="font-editorial italic text-sm text-burgundy">Serving Kottayam, Pala, Elanji &amp; Central Kerala</p>
@@ -638,16 +616,15 @@
     </div>
   </footer>
 
-  <!-- GOOGLE PAY STYLE QUOTATION CONFIRMATION MODAL -->
+  <!-- GOOGLE PAY STYLE SUCCESS MODAL -->
   <div
     id="gpay-success-modal"
     role="dialog"
     aria-modal="true"
     aria-labelledby="gpay-modal-title"
-    class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-espresso/60 backdrop-blur-xs"
+    class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-espresso/60"
   >
     <div class="w-full max-w-md rounded-3xl bg-cream border border-gold/40 shadow-2xl p-7 sm:p-8 text-center relative overflow-hidden">
-      <!-- Animated Google Pay Style Success Badge -->
       <div class="relative w-24 h-24 mx-auto mb-5 flex items-center justify-center">
         <span class="gpay-ripple absolute inset-0 rounded-full bg-emerald-500/25"></span>
         <div class="gpay-circle relative w-20 h-20 rounded-full bg-emerald-600 text-white flex items-center justify-center shadow-lg">
@@ -668,18 +645,17 @@
       <h3 id="gpay-modal-title" class="font-editorial text-3xl font-bold text-burgundy mt-1">
         Request Received!
       </h3>
-      <p id="gpay-modal-subtitle" class="text-sm text-muted mt-2 leading-relaxed">
-        Your event details and menu selections have been dispatched to <strong class="text-espresso">angeleventselanji1999@gmail.com</strong>. Our catering desk will call you shortly.
+      <p class="text-sm text-muted mt-2 leading-relaxed">
+        Your event details and selections have been dispatched to <strong class="text-espresso">angeleventselanji1999@gmail.com</strong>.
       </p>
 
-      <!-- Compact Receipt Card -->
       <div id="gpay-receipt-box" class="mt-5 rounded-2xl bg-ivory border border-gold/30 p-4 text-left text-xs space-y-1.5 text-espresso"></div>
 
       <div class="mt-6 flex flex-col sm:flex-row gap-2.5">
         <button
           id="gpay-done-btn"
           type="button"
-          class="flex-1 h-11 px-6 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold tracking-wide shadow-sm transition-colors"
+          class="flex-1 h-11 px-6 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold tracking-wide transition-colors"
         >
           Done
         </button>
@@ -688,162 +664,36 @@
           type="button"
           class="h-11 px-5 rounded-full bg-ivory hover:bg-linen text-burgundy border border-gold/35 text-xs font-semibold uppercase tracking-wider transition-colors"
         >
-          Also Open Email App
+          Open Email App
         </button>
       </div>
     </div>
   </div>
 
   <script>
-    // =========================================================================
-    // 1. MENU & LIVE STATIONS DATA (Zero default selections)
-    // =========================================================================
     const MENU_ITEMS = [
-      {
-        id: 'kerala-sadhya',
-        name: 'Royal Onam & Wedding Sadhya',
-        cuisine: 'south-indian',
-        tags: ['south-indian', 'vegetarian'],
-        veg: true,
-        desc: 'Traditional banana leaf feast with 24+ accompaniments, sambar, avial, olan, pachadi & twin payasams.',
-        image: 'https://i.pinimg.com/736x/20/95/5a/20955a45f901ca76b56e57b5b4eeaa33.jpg'
-      },
-      {
-        id: 'appam-stew',
-        name: 'Vellayappam & Duck / Mutton Stew',
-        cuisine: 'south-indian',
-        tags: ['south-indian'],
-        veg: false,
-        desc: 'Lacy fermented rice hoppers paired with slow-simmered coconut milk spice stew.',
-        image: 'https://i.pinimg.com/736x/39/2d/66/392d661a2493f2c4cf2328593c8a109c.jpg'
-      },
-      {
-        id: 'beef-ulathiyathu',
-        name: 'Kottayam Syrian Beef Ularthiyathu',
-        cuisine: 'south-indian',
-        tags: ['south-indian'],
-        veg: false,
-        desc: 'Slow-roasted tender beef cubes tossed with roasted coconut slivers, curry leaves & crushed pepper.',
-        image: 'https://i.pinimg.com/736x/3c/69/59/3c69593b6f7503121eb432695f2008a3.jpg'
-      },
-      {
-        id: 'karimeen-pollichathu',
-        name: 'Backwater Karimeen Pollichathu',
-        cuisine: 'seafood',
-        tags: ['seafood', 'south-indian'],
-        veg: false,
-        desc: 'Pearl spot fish marinated in Kuttanad masala, wrapped in wilted banana leaf and pan-seared.',
-        image: 'https://i.pinimg.com/736x/25/b7/51/25b7517b6376734321c90687d7d9726c.jpg'
-      },
-      {
-        id: 'fish-mango-curry',
-        name: 'Alleppey Fish Mango Curry',
-        cuisine: 'seafood',
-        tags: ['seafood', 'south-indian'],
-        veg: false,
-        desc: 'Kingfish steaks simmered in tangy raw mango, ginger, and creamy coconut milk gravy.',
-        image: 'https://i.pinimg.com/736x/14/8e/76/148e76c042f92f6484b179033560b109.jpg'
-      },
-      {
-        id: 'butter-chicken-naan',
-        name: 'Old Delhi Butter Chicken & Garlic Naan',
-        cuisine: 'north-indian',
-        tags: ['north-indian'],
-        veg: false,
-        desc: 'Char-grilled tandoori chicken simmered in velvety tomato-cashew makhani gravy with buttered naan.',
-        image: 'https://i.pinimg.com/736x/5d/2c/68/5d2c6831c8c72f7282b9c719843b5a7c.jpg'
-      },
-      {
-        id: 'paneer-tikka-masala',
-        name: 'Smoked Paneer Tikka Lababdar',
-        cuisine: 'north-indian',
-        tags: ['north-indian', 'vegetarian'],
-        veg: true,
-        desc: 'Cottage cheese cubes charred over embers and folded into rich saffron-kissed onion-tomato gravy.',
-        image: 'https://i.pinimg.com/736x/48/70/47/48704793c2330992623a6f4584955e8a.jpg'
-      },
-      {
-        id: 'veg-pulao-kurma',
-        name: 'Kashmiri Saffron Pulao & Navratan Kurma',
-        cuisine: 'vegetarian',
-        tags: ['vegetarian', 'north-indian'],
-        veg: true,
-        desc: 'Fragrant basmati rice studded with roasted nuts and saffron, served alongside royal nine-gem vegetable kurma.',
-        image: 'https://i.pinimg.com/736x/89/8a/47/898a47c3234603227a3c42a31e2c444d.jpg'
-      },
-      {
-        id: 'dragon-chicken-noodles',
-        name: 'Crispy Dragon Chicken & Burnt Garlic Noodles',
-        cuisine: 'chinese',
-        tags: ['chinese'],
-        veg: false,
-        desc: 'Wok-tossed julienned chicken glazed in fiery chili-cashew reduction with aromatic wok noodles.',
-        image: 'https://i.pinimg.com/736x/43/4c/26/434c26f13142667a8a4b21520d822b6d.jpg'
-      },
-      {
-        id: 'gobi-manchurian-fried-rice',
-        name: 'Chilli Paneer & Schezwan Veg Fried Rice',
-        cuisine: 'chinese',
-        tags: ['chinese', 'vegetarian'],
-        veg: true,
-        desc: 'Crisp cottage cheese tossed with bell peppers and spring onions alongside smoky wok-fried rice.',
-        image: 'https://i.pinimg.com/736x/53/98/03/539803f3901679779784369a47c21b38.jpg'
-      },
-      {
-        id: 'chicken-65-platter',
-        name: 'Malabar Chicken 65 & Crispy Cutlets',
-        cuisine: 'starters',
-        tags: ['starters', 'south-indian'],
-        veg: false,
-        desc: 'Bite-sized spiced fried chicken tossed with crisp curry leaves and handmade Kerala meat cutlets.',
-        image: 'https://i.pinimg.com/736x/78/11/86/7811867879182315f380115100350c9b.jpg'
-      },
-      {
-        id: 'tender-coconut-welcome',
-        name: 'Chilled Tender Coconut & Ginger Lime Elixirs',
-        cuisine: 'drinks',
-        tags: ['drinks', 'vegetarian'],
-        veg: true,
-        desc: 'Refreshing natural tender coconut coolers and mint-ginger lime shots served upon guest arrival.',
-        image: 'https://i.pinimg.com/736x/60/32/48/603248e9101501696b7c54723c07c9a6.jpg'
-      },
-      {
-        id: 'palada-payasam',
-        name: 'Ada Pradhaman & Palada Payasam Trio',
-        cuisine: 'desserts',
-        tags: ['desserts', 'vegetarian', 'south-indian'],
-        veg: true,
-        desc: 'Slow-reduced pink palada, jaggery-coconut ada pradhaman, and roasted cashew-raisin garnish.',
-        image: 'https://i.pinimg.com/736x/92/4c/49/924c49725a70338282909d3091f2a3e8.jpg'
-      }
+      { id: 'kerala-sadhya', name: 'Royal Onam & Wedding Sadhya', cuisine: 'south-indian', tags: ['south-indian', 'vegetarian'], veg: true, desc: 'Traditional banana leaf feast with sambar, avial, olan, pachadi, thoran & twin payasams.' },
+      { id: 'appam-stew', name: 'Vellayappam & Duck / Mutton Stew', cuisine: 'south-indian', tags: ['south-indian'], veg: false, desc: 'Lacy fermented rice hoppers paired with slow-simmered coconut milk spice stew.' },
+      { id: 'beef-ulathiyathu', name: 'Kottayam Syrian Beef Ularthiyathu', cuisine: 'south-indian', tags: ['south-indian'], veg: false, desc: 'Slow-roasted tender beef cubes tossed with roasted coconut slivers, curry leaves & crushed pepper.' },
+      { id: 'karimeen-pollichathu', name: 'Backwater Karimeen Pollichathu', cuisine: 'seafood', tags: ['seafood', 'south-indian'], veg: false, desc: 'Pearl spot fish marinated in Kuttanad masala, wrapped in wilted banana leaf and pan-seared.' },
+      { id: 'fish-mango-curry', name: 'Alleppey Fish Mango Curry', cuisine: 'seafood', tags: ['seafood', 'south-indian'], veg: false, desc: 'Kingfish steaks simmered in tangy raw mango, ginger, and creamy coconut milk gravy.' },
+      { id: 'butter-chicken-naan', name: 'Old Delhi Butter Chicken & Garlic Naan', cuisine: 'north-indian', tags: ['north-indian'], veg: false, desc: 'Char-grilled tandoori chicken simmered in velvety tomato-cashew makhani gravy with buttered naan.' },
+      { id: 'paneer-tikka-masala', name: 'Smoked Paneer Tikka Lababdar', cuisine: 'north-indian', tags: ['north-indian', 'vegetarian'], veg: true, desc: 'Cottage cheese cubes charred over embers and folded into rich saffron-kissed onion-tomato gravy.' },
+      { id: 'veg-pulao-kurma', name: 'Kashmiri Saffron Pulao & Navratan Kurma', cuisine: 'vegetarian', tags: ['vegetarian', 'north-indian'], veg: true, desc: 'Fragrant basmati rice studded with roasted nuts and saffron, served alongside royal vegetable kurma.' },
+      { id: 'dragon-chicken-noodles', name: 'Crispy Dragon Chicken & Burnt Garlic Noodles', cuisine: 'chinese', tags: ['chinese'], veg: false, desc: 'Wok-tossed julienned chicken glazed in chili-cashew reduction with aromatic wok noodles.' },
+      { id: 'chilli-paneer-fried-rice', name: 'Chilli Paneer & Schezwan Veg Fried Rice', cuisine: 'chinese', tags: ['chinese', 'vegetarian'], veg: true, desc: 'Crisp cottage cheese tossed with bell peppers and spring onions alongside smoky wok-fried rice.' },
+      { id: 'chicken-65-platter', name: 'Malabar Chicken 65 & Crispy Cutlets', cuisine: 'starters', tags: ['starters', 'south-indian'], veg: false, desc: 'Bite-sized spiced fried chicken tossed with crisp curry leaves and handmade Kerala meat cutlets.' },
+      { id: 'tender-coconut-welcome', name: 'Chilled Tender Coconut & Ginger Lime Elixirs', cuisine: 'drinks', tags: ['drinks', 'vegetarian'], veg: true, desc: 'Refreshing natural tender coconut coolers and mint-ginger lime shots served upon arrival.' },
+      { id: 'palada-payasam', name: 'Ada Pradhaman & Palada Payasam Trio', cuisine: 'desserts', tags: ['desserts', 'vegetarian', 'south-indian'], veg: true, desc: 'Slow-reduced pink palada, jaggery-coconut ada pradhaman, and roasted cashew-raisin garnish.' }
     ];
 
     const LIVE_STATIONS = [
-      {
-        id: 'station-appam-stew',
-        name: 'Live Vellayappam & Kallappam Counter',
-        desc: 'Hot lacy appams swirled to order with coconut milk stews.'
-      },
-      {
-        id: 'station-thattu-dosa',
-        name: 'Live Thattu Dosa & Chammanthi Bar',
-        desc: 'Mini ghee podi dosas served piping hot with five Kerala chutneys.'
-      },
-      {
-        id: 'station-chaat',
-        name: 'Royal North Indian Chaat & Pani Puri',
-        desc: 'Crisp puris, dahi bhalla, and tangy tamarind-mint infusions.'
-      },
-      {
-        id: 'station-icecream-bar',
-        name: 'Artisanal Ice Cream & Self-Serve Sprinkle Bar',
-        desc: 'Scooped tropical flavors with warm chocolate fudge, nuts & toppings.'
-      }
+      { id: 'station-appam-stew', name: 'Live Vellayappam & Kallappam Counter', desc: 'Hot lacy appams swirled to order with coconut milk stews.' },
+      { id: 'station-thattu-dosa', name: 'Live Thattu Dosa & Chammanthi Bar', desc: 'Mini ghee podi dosas served piping hot with five Kerala chutneys.' },
+      { id: 'station-chaat', name: 'Royal North Indian Chaat & Pani Puri', desc: 'Crisp puris, dahi bhalla, and tangy tamarind-mint infusions.' },
+      { id: 'station-icecream-bar', name: 'Artisanal Ice Cream & Self-Serve Sprinkle Bar', desc: 'Scooped tropical flavors with warm chocolate fudge, nuts & toppings.' }
     ];
 
-    // =========================================================================
-    // 2. STATE (Explicitly empty by default — ZERO pre-selected dishes!)
-    // =========================================================================
     const state = {
       selectedIds: new Set(),
       activeCuisine: 'all',
@@ -851,14 +701,8 @@
       searchQuery: ''
     };
 
-    // Ensure no stale localStorage pre-selects dishes
-    try {
-      localStorage.removeItem('angel_selected_dishes');
-    } catch (e) {}
+    try { localStorage.removeItem('angel_selected_dishes'); } catch (e) {}
 
-    // =========================================================================
-    // 3. RENDER MENU & STATIONS
-    // =========================================================================
     const menuGrid = document.getElementById('menu-grid');
     const menuEmptyState = document.getElementById('menu-empty-state');
     const stationsGrid = document.getElementById('stations-grid');
@@ -892,33 +736,28 @@
         .map((item) => {
           const isSelected = state.selectedIds.has(item.id);
           return `
-            <article class="rounded-3xl overflow-hidden bg-ivory border ${isSelected ? 'border-burgundy ring-2 ring-burgundy/20' : 'border-gold/30'} flex flex-col justify-between transition-all">
+            <article class="rounded-3xl p-6 bg-ivory border ${isSelected ? 'border-burgundy ring-2 ring-burgundy/20' : 'border-gold/30'} flex flex-col justify-between gap-4 transition-all">
               <div>
-                <div class="relative h-52 overflow-hidden bg-linen">
-                  <img src="${item.image}" alt="${item.name}" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
-                  <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-cream/95 backdrop-blur-xs text-[11px] font-semibold uppercase tracking-wider text-espresso border border-gold/30">
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span class="px-3 py-1 rounded-full bg-cream text-[11px] font-semibold uppercase tracking-wider text-espresso border border-gold/30">
                     ${item.veg ? 'Pure Veg' : 'Signature'}
                   </span>
+                  <span class="text-xs font-medium text-gold uppercase tracking-wider">${item.cuisine.replace('-', ' ')}</span>
                 </div>
-                <div class="p-5 pb-3">
-                  <h3 class="font-editorial text-2xl font-bold text-burgundy leading-snug">${item.name}</h3>
-                  <p class="text-xs sm:text-sm text-muted mt-1.5 leading-relaxed">${item.desc}</p>
-                </div>
+                <h3 class="font-editorial text-2xl font-bold text-burgundy leading-snug">${item.name}</h3>
+                <p class="text-xs sm:text-sm text-muted mt-2 leading-relaxed">${item.desc}</p>
               </div>
-              <div class="px-5 pb-5 pt-2 flex items-center justify-between gap-3">
-                <span class="text-xs font-medium text-gold uppercase tracking-wider">${item.cuisine.replace('-', ' ')}</span>
-                <button
-                  type="button"
-                  data-toggle-id="${item.id}"
-                  class="h-10 px-4 rounded-full text-xs font-semibold uppercase tracking-wider transition-colors ${
-                    isSelected
-                      ? 'bg-burgundy text-cream'
-                      : 'bg-cream hover:bg-burgundy text-burgundy hover:text-cream border border-gold/40'
-                  }"
-                >
-                  ${isSelected ? '&#10003; Added' : '+ Add to Quote'}
-                </button>
-              </div>
+              <button
+                type="button"
+                data-toggle-id="${item.id}"
+                class="w-full h-10 px-4 rounded-full text-xs font-semibold uppercase tracking-wider transition-colors ${
+                  isSelected
+                    ? 'bg-burgundy text-cream'
+                    : 'bg-cream hover:bg-burgundy text-burgundy hover:text-cream border border-gold/40'
+                }"
+              >
+                ${isSelected ? '&#10003; Added to Quote' : '+ Add to Quote'}
+              </button>
             </article>
           `;
         })
@@ -956,27 +795,26 @@
     }
 
     function renderSelectedSummary() {
-      const catalog = getAllCatalogItems();
-      const chosen = catalog.filter((item) => state.selectedIds.has(item.id));
+      const chosen = getAllCatalogItems().filter((item) => state.selectedIds.has(item.id));
       const count = chosen.length;
 
       menuDrawerCount.textContent = String(count);
       if (count > 0) {
         navSelectedBadge.classList.remove('hidden');
-        navSelectedBadge.classList.add('sm:inline-flex');
+        navSelectedBadge.classList.add('md:inline-flex');
         navSelectedCount.textContent = `${count} ${count === 1 ? 'Item' : 'Items'} Selected`;
         clearAllBtn.classList.remove('hidden');
       } else {
         navSelectedBadge.classList.add('hidden');
-        navSelectedBadge.classList.remove('sm:inline-flex');
+        navSelectedBadge.classList.remove('md:inline-flex');
         clearAllBtn.classList.add('hidden');
       }
 
       if (count === 0) {
         selectedItemsList.innerHTML = `
           <div class="rounded-2xl border border-dashed border-gold/40 bg-cream/70 p-5 text-center">
-            <p class="text-sm font-medium text-espresso">No dishes or stations selected yet.</p>
-            <p class="text-xs text-muted mt-1">Browse the Menu Collection above and tap <strong>+ Add to Quote</strong>, or submit an open event inquiry right away.</p>
+            <p class="text-sm font-medium text-espresso">No items selected yet.</p>
+            <p class="text-xs text-muted mt-1">Tap <strong>+ Add to Quote</strong> on any dish or live counter, or submit an open event inquiry.</p>
           </div>
         `;
         return;
@@ -990,7 +828,6 @@
             <button
               type="button"
               data-toggle-id="${item.id}"
-              aria-label="Remove ${item.name}"
               class="text-xs font-semibold text-burgundy hover:underline shrink-0"
             >
               Remove
@@ -1013,10 +850,8 @@
     }
 
     document.addEventListener('click', (e) => {
-      const toggleBtn = e.target.closest('[data-toggle-id]');
-      if (toggleBtn) {
-        toggleItem(toggleBtn.getAttribute('data-toggle-id'));
-      }
+      const btn = e.target.closest('[data-toggle-id]');
+      if (btn) toggleItem(btn.getAttribute('data-toggle-id'));
     });
 
     clearAllBtn.addEventListener('click', () => {
@@ -1026,13 +861,9 @@
       renderSelectedSummary();
     });
 
-    // =========================================================================
-    // 4. CUISINE TABS, RIGHT SCROLL ARROW, PURE VEG & SEARCH
-    // =========================================================================
     const cuisineTabsScroll = document.getElementById('cuisine-tabs-scroll');
     const cuisineScrollRightBtn = document.getElementById('cuisine-scroll-right');
     const pureVegBtn = document.getElementById('pure-veg-btn');
-    const pureVegDot = document.getElementById('pure-veg-dot');
     const menuSearchInput = document.getElementById('menu-search-input');
     const resetFiltersBtn = document.getElementById('reset-filters-btn');
 
@@ -1059,13 +890,9 @@
       if (state.pureVegOnly) {
         pureVegBtn.classList.remove('bg-ivory', 'text-espresso');
         pureVegBtn.classList.add('bg-emerald-800', 'text-cream', 'border-emerald-800');
-        pureVegDot.classList.remove('bg-gold/40');
-        pureVegDot.classList.add('bg-emerald-300');
       } else {
         pureVegBtn.classList.add('bg-ivory', 'text-espresso');
         pureVegBtn.classList.remove('bg-emerald-800', 'text-cream', 'border-emerald-800');
-        pureVegDot.classList.add('bg-gold/40');
-        pureVegDot.classList.remove('bg-emerald-300');
       }
       renderMenu();
     });
@@ -1083,8 +910,6 @@
       pureVegBtn.setAttribute('aria-pressed', 'false');
       pureVegBtn.classList.add('bg-ivory', 'text-espresso');
       pureVegBtn.classList.remove('bg-emerald-800', 'text-cream', 'border-emerald-800');
-      pureVegDot.classList.add('bg-gold/40');
-      pureVegDot.classList.remove('bg-emerald-300');
       document.querySelectorAll('.cuisine-pill').forEach((pill, idx) => {
         pill.className =
           idx === 0
@@ -1094,9 +919,6 @@
       renderMenu();
     });
 
-    // =========================================================================
-    // 5. THREE-DOTS NAVIGATION DROPDOWN
-    // =========================================================================
     const navDotsBtn = document.getElementById('nav-dots-btn');
     const navDotsMenu = document.getElementById('nav-dots-menu');
 
@@ -1107,8 +929,8 @@
 
     navDotsBtn.addEventListener('click', (e) => {
       e.stopPropagation();
-      const isHidden = navDotsMenu.classList.contains('hidden');
-      if (isHidden) {
+      const hidden = navDotsMenu.classList.contains('hidden');
+      if (hidden) {
         navDotsMenu.classList.remove('hidden');
         navDotsBtn.setAttribute('aria-expanded', 'true');
       } else {
@@ -1121,9 +943,7 @@
     });
 
     document.addEventListener('click', (e) => {
-      if (!navDotsMenu.contains(e.target) && e.target !== navDotsBtn) {
-        closeDotsMenu();
-      }
+      if (!navDotsMenu.contains(e.target) && e.target !== navDotsBtn) closeDotsMenu();
     });
 
     document.addEventListener('keydown', (e) => {
@@ -1133,9 +953,6 @@
       }
     });
 
-    // =========================================================================
-    // 6. QUOTATION SUBMISSION + GOOGLE PAY STYLE CONFIRMATION MODAL
-    // =========================================================================
     const RECIPIENT_EMAIL = 'angeleventselanji1999@gmail.com';
     const quotationForm = document.getElementById('quotation-form');
     const submitQuoteBtn = document.getElementById('submit-quote-btn');
@@ -1147,31 +964,19 @@
     const gpayMailFallbackBtn = document.getElementById('gpay-mail-fallback-btn');
 
     function buildQuotationPayload() {
-      const name = document.getElementById('client-name').value.trim();
-      const phone = document.getElementById('client-phone').value.trim();
-      const email = document.getElementById('client-email').value.trim();
-      const eventType = document.getElementById('event-type').value;
-      const eventDate = document.getElementById('event-date').value;
-      const session = document.getElementById('event-session').value;
-      const guests = document.getElementById('guest-count').value.trim();
-      const venue = document.getElementById('event-venue').value.trim();
-      const notes = document.getElementById('event-notes').value.trim();
-
-      const chosenNames = getAllCatalogItems()
-        .filter((item) => state.selectedIds.has(item.id))
-        .map((item) => item.name);
-
       return {
-        name,
-        phone,
-        email,
-        eventType,
-        eventDate,
-        session,
-        guests,
-        venue,
-        notes,
-        chosenNames
+        name: document.getElementById('client-name').value.trim(),
+        phone: document.getElementById('client-phone').value.trim(),
+        email: document.getElementById('client-email').value.trim(),
+        eventType: document.getElementById('event-type').value,
+        eventDate: document.getElementById('event-date').value,
+        session: document.getElementById('event-session').value,
+        guests: document.getElementById('guest-count').value.trim(),
+        venue: document.getElementById('event-venue').value.trim(),
+        notes: document.getElementById('event-notes').value.trim(),
+        chosenNames: getAllCatalogItems()
+          .filter((item) => state.selectedIds.has(item.id))
+          .map((item) => item.name)
       };
     }
 
@@ -1207,7 +1012,7 @@
         ['Occasion', `${data.eventType} • ${data.session}`],
         ['Date & Guests', `${data.eventDate} • ${data.guests} Guests`],
         ['Venue', data.venue],
-        ['Selected Items', data.chosenNames.length > 0 ? `${data.chosenNames.length} dishes/stations` : 'Open consultation']
+        ['Selected Items', data.chosenNames.length > 0 ? `${data.chosenNames.length} items` : 'Open consultation']
       ];
       rows.forEach(([label, val]) => {
         const row = document.createElement('div');
@@ -1222,7 +1027,6 @@
         row.appendChild(v);
         gpayReceiptBox.appendChild(row);
       });
-
       gpayModal.classList.remove('hidden');
     }
 
@@ -1234,26 +1038,19 @@
     gpayModal.addEventListener('click', (e) => {
       if (e.target === gpayModal) closeGpayModal();
     });
-
-    openEmailAppBtn.addEventListener('click', () => {
-      openMailClient(buildQuotationPayload());
-    });
-
-    gpayMailFallbackBtn.addEventListener('click', () => {
-      openMailClient(buildQuotationPayload());
-    });
+    openEmailAppBtn.addEventListener('click', () => openMailClient(buildQuotationPayload()));
+    gpayMailFallbackBtn.addEventListener('click', () => openMailClient(buildQuotationPayload()));
 
     quotationForm.addEventListener('submit', async (e) => {
       e.preventDefault();
       const data = buildQuotationPayload();
-
       submitQuoteBtn.disabled = true;
       const originalBtnHTML = submitQuoteBtn.innerHTML;
       submitQuoteBtn.textContent = 'Sending Quotation...';
       quoteInlineStatus.classList.add('hidden');
 
       try {
-        const response = await fetch(`https://formsubmit.co/ajax/${RECIPIENT_EMAIL}`, {
+        await fetch(`https://formsubmit.co/ajax/${RECIPIENT_EMAIL}`, {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
@@ -1275,16 +1072,10 @@
             Notes: data.notes || 'None'
           })
         });
-
-        const result = await response.json().catch(() => ({}));
-        if (response.ok && (result.success === 'true' || result.success === true || !result.message)) {
-          showGpayModal(data);
-        } else {
-          showGpayModal(data);
-        }
+        showGpayModal(data);
       } catch (err) {
         quoteInlineStatus.textContent =
-          'Could not reach the instant email relay from this network. Tap "Open in Email App" to send your quotation directly.';
+          'Could not reach the instant email relay from this network. Tap "Open Email App" to send your quotation directly.';
         quoteInlineStatus.classList.remove('hidden');
         showGpayModal(data);
       } finally {
@@ -1293,10 +1084,10 @@
       }
     });
 
-    // Initial render
     renderMenu();
     renderStations();
     renderSelectedSummary();
   </script>
 </body>
 </html>
+What's
